@@ -1,8 +1,14 @@
 # CapDisplay
 
-A small Windows app that shows your capture card's video in a window and plays its audio.
+A simple rust Windows app that shows your capture card's video in a window and plays its audio.
 
-You can pick the card, resolution and audio input from the top bar.
+Top bar has settings for which card to use and what audio device.
+
+### Preview
+
+![app](./assets/preview.png)
+
+### Shortcuts
 
 | Key | Action |
 | --- | --- |
@@ -10,7 +16,7 @@ You can pick the card, resolution and audio input from the top bar.
 | Esc | Exit fullscreen |
 | M | Mute |
 
-## Build
+### Build
 
 Requires [Rust](https://rustup.rs).
 
@@ -18,4 +24,4 @@ Requires [Rust](https://rustup.rs).
 cargo build --release
 ```
 
-The app ends up at `target/release/CapDisplay.exe`.
+The app builds in `target/release/CapDisplay.exe`.
