@@ -1,6 +1,6 @@
 # CapDisplay
 
-A simple Windows app that shows your capture card's video in a window and plays its audio.
+A simple app to view your capture cards output on your PC.
 
 
 ### Shortcuts
