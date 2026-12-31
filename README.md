@@ -34,3 +34,7 @@ cargo build --release
 ```
 
 The app builds in `target/release/CapDisplay.exe`.
+
+### License
+
+[MIT](./LICENSE)
